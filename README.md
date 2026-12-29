@@ -1,10 +1,8 @@
 # 新三国音效键盘 · 阿米洛 VS100 社区修订版
 
-按下主键盘的 `0`，听到的是「零陵上将军邢道荣」。换到小键盘的 `0`，邢道荣会先喊一句「说出吾名，吓汝一跳！」
-
 本项目基于 [依然匹萨吧（PizzaDark）](https://space.bilibili.com/6297797) 的 [SoundKeyboard 音效键盘](https://github.com/PizzaDark/SoundKeyboard) 修改，沿用原作者的《新三国音效包 v2.0（阿米洛适配版）》。感谢原作者公开源码并整理音效。
 
-**Windows 10 / 11 x64** · **社区版 1.1，含三键原声更新** · **免费，限非商业使用**
+**社区版 1.1** · **免费，限非商业使用**
 
 本版针对阿米洛 VS100 新三国主题键盘调整了按键识别和台词。程序在电脑上播放音效，不修改键盘固件，与阿米洛官方驱动相互独立。
 
@@ -16,8 +14,8 @@
 
 | 文件 | 用途 |
 | --- | --- |
-| `SoundKeyboard-VS100-Win64-BXC.zip` | 完整程序，含运行环境、音效包和本次三键更新 |
-| `VS100-B-X-Ctrl-Patch.zip` | 仅供已安装上一版 `SoundKeyboard-VS100-Win64.zip` 的用户更新三个音频文件 |
+| `SoundKeyboard-VS100-Win64-BXC.zip` | 完整程序 |
+
 
 1. 退出旧程序，包括系统托盘中仍在运行的实例，避免按一次响两次。
 2. 将完整包解压到有写入权限的文件夹。保留 `app`、`runtime`、`default_pack` 和启动程序的相对位置。
@@ -33,7 +31,7 @@
 
 </details>
 
-## 本次三键更新
+## 目前更新的内容
 
 | 按键 | 当前台词 | 剪辑说明 |
 | --- | --- | --- |
@@ -64,20 +62,15 @@
 | --- | --- | --- |
 | 左右 `Shift` | 按键本身静音，不切换倒放 | 分别播放「东头一个汉」「西头一个汉」，或每按一次切换倒放 |
 | `Caps Lock` | 播放「来，换大盏」，正常切换大小写 | 静音，或每按一次切换低八度 |
-| `Fn` | 点击屏幕上的 `Fn` 或按 `F14` 播放「实乃天意」 | 检测实体 Fn，或绑定备用键 |
+
 
 <details>
 <summary>查看「按键与变声」设置截图</summary>
 
-![设置面板，可切换 Shift、Caps Lock 和小键盘 0 的行为，检测 Fn 并试听](docs/images/settings.png)
+![设置面板，可切换 Shift、Caps Lock 和小键盘 0 的行为](docs/images/settings.png)
 
 </details>
 
-### 实体 Fn 没有声音怎么办？
-
-1. 点击 **检测并绑定 Fn**，单按一次实体 `Fn`。如果出现键名，点击 **确定**。
-2. 如果没有出现键名，键盘可能在固件内部处理了 Fn，Windows 无法把这次单按传给程序。可以在同一窗口按一个少用的键并确认，或直接使用屏幕上的 `Fn`。
-3. 点击 **恢复 F14** 可撤销备用键绑定。绑定只改变音效，备用键原有的系统功能仍会执行。
 
 如需调整硬件键位，可查看[阿米洛网页驱动](https://www.varmilo.cn/driver.html)中的 **VA100-WEB** 和 [VS100 使用手册](https://www.varmilo.cn/394565-394565.html)。
 
@@ -99,10 +92,6 @@
 ```powershell
 .\runtime\python.exe -B -X utf8 .\app\run.py
 ```
-
-- **软件与原音效包**　[PizzaDark/SoundKeyboard 1.0 发布页](https://github.com/PizzaDark/SoundKeyboard/releases/tag/1.0) 提供原版程序和阿米洛适配音效包。本版在其公开源码基础上修改了按键识别、设置界面、音效播放和启动器。
-- **原剧对白**　音量减「人多眼杂不可说」、Page Up「上不愧于天」、Page Down「下不负于民」及小键盘除号「除之而后快」均按键帽文字跨场景剪接，能听到不同角色的声音。剪辑使用《三国》（2010）原剧录音，未使用合成配音。
-- **片段定位**　感谢[折棒字幕项目](https://github.com/new3-research/zhebang-subtitles)和[剧集字幕索引](https://xs.subku.app/episodes)。各段台词的集数、时间点及视频链接见完整包内的 `default_pack/使用与来源.txt`。
 
 ## 许可与署名
 
